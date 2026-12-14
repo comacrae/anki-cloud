@@ -14,7 +14,7 @@ build/
 .env.*
 !.env.example
 
-*.anki2
+
 *.anki21
 *.anki21b
 *.anki2-wal
@@ -22,6 +22,7 @@ build/
 *.anki2-journal
 collection.media/
 *.apkg
+*.colpkg
 
 .terraform/
 *.tfstate
